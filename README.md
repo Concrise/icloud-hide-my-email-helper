@@ -4,24 +4,6 @@
 
 它绕开 `icloud.com.cn` 的中文页面渲染问题，在 iCloud 页面右下角提供一个独立管理面板。脚本只在当前浏览器页面里运行，复用你已经登录的 iCloud 会话，不上传 Apple ID、密码、验证码、cookie 或隐藏邮箱列表。
 
-## 已验证结果
-
-- GitHub Raw 最新版安装链接：`https://raw.githubusercontent.com/Concrise/icloud-hide-my-email-helper/main/icloud-hide-my-email-helper.user.js`。
-- 统一发布中心镜像安装链接：`https://scripts.e-perfumy.eu.org/userscripts/icloud-hme/latest.user.js`。
-- 旧 Cloudflare Pages 最新版安装链接：`https://icloud-hme-helper.e-perfumy.eu.org/latest.user.js`；该脚本已把更新地址指向新版安装入口。
-- 兼容旧安装链接：`https://icloud-hme-helper.e-perfumy.eu.org/icloud-hme-cn-helper.user.js`。
-- 历史版本从 `0.3.2` 开始保留，例如：`https://scripts.e-perfumy.eu.org/userscripts/icloud-hme/0.3.2.user.js`、`https://scripts.e-perfumy.eu.org/userscripts/icloud-hme/0.3.4.user.js`。
-- Pages 项目名：`icloud-hme-helper`；自定义域名：`icloud-hme-helper.e-perfumy.eu.org`。
-- 脚本猫、Tampermonkey、Violentmonkey 导入时必须使用 `.user.js` 原始脚本链接；根路径 `/` 已重定向到该脚本，但最稳妥仍是复制完整 `.user.js` 链接。
-- 国区账号可用端点：`setup.icloud.com.cn` 自动发现 `premiummailsettings`，本次实测服务主机为 `p217-maildomainws.icloud.com.cn`。
-- `0.2.0` 起网络层对齐 `Aries-by/iCloud-Hide-My-Email-` 的可用实现：优先使用 `GM_xmlhttpRequest`，带 `withCredentials: true`、`Origin: https://www.icloud.com.cn` 和 `clientBuildNumber/clientId` 查询参数。
-- `0.2.1` 增加按标签筛选管理、当前页全选/取消选择和每页最大展示数设置。
-- `0.3.3` 修复移动端/脚本猫环境下面板主体滚动区被截断的问题。
-- `0.3.4` 改为大尺寸管理面板，桌面端覆盖大半屏，移动端基本全屏，方便管理多个邮箱。
-- 底层接口已验证：读取列表、创建、编辑标签/备注、停用、恢复、停用后删除。
-- UI 已验证：通过面板创建一个 `opencode-ui-test-*` 临时地址，再停用并删除，最终列表恢复为 6 个停用地址。
-- 最终确认：测试后没有留下启用地址或测试地址。
-
 ## 功能
 
 - 刷新并查看全部 Hide My Email 地址。
