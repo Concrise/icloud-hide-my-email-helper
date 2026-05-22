@@ -1,0 +1,22 @@
+/icloud-hme-cn-helper.user.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: no-cache
+
+/latest.user.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: no-cache
+
+/icloud-hme-cn-helper-0.3.2.user.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: public, max-age=31536000, immutable
+
+/icloud-hme-cn-helper-0.3.3.user.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: public, max-age=31536000, immutable
+
+/icloud-hme-cn-helper-0.3.4.user.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: no-cache
+
+/*
+  X-Content-Type-Options: nosniff
