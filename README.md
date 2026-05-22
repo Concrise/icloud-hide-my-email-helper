@@ -42,7 +42,7 @@ Android Chrome 不支持扩展，建议使用以下任一组合：
 - 脚本权限只用于当前页面和 Apple/iCloud 域名。`0.2.0` 起默认使用 `GM_xmlhttpRequest` 发送 iCloud 请求；`@connect` 仅允许 `icloud.com`、`icloud.com.cn` 及其子域。
 - 脚本只匹配 `https://www.icloud.com.cn/*` 和 `https://www.icloud.com/*`。
 - 脚本只调用 Apple/iCloud 当前页面可访问的接口。
-- Apple 官方文档未公开 Hide My Email 创建频率阈值；Apple Discussions 有用户反馈“2 个/分钟、10 个/小时”和短时间 20 个触发 `Email Limit Reached`。因此脚本默认批量快速创建最多 10 个，多个地址之间等待 35 秒。
+- Apple 官方文档未公开 Hide My Email 创建频率阈值；Apple Discussions 有用户反馈“2 个/分钟、10 个/小时”和短时间 20 个触发 `Email Limit Reached`。因此脚本默认批量快速创建最多 5 个，多个地址之间等待 35 秒。
 - 永久删除前会弹出确认框。
 - 批量删除建议先导出 CSV。
 

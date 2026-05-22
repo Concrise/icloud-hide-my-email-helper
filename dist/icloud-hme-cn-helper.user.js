@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         iCloud CN Hide My Email Helper
 // @namespace    https://opencode.local/icloud-hme-cn-helper
-// @version      0.3.4
+// @version      0.3.5
 // @description  Local iCloud+ Hide My Email manager for iCloud.com.cn and iCloud.com. Windows & Android friendly.
 // @author       opencode
 // @homepageURL   https://github.com/Concrise/icloud-hide-my-email-helper
@@ -28,7 +28,7 @@
   'use strict';
 
   const APP_ID = 'opencode-icloud-hme-helper';
-  const SCRIPT_VERSION = '0.3.4';
+  const SCRIPT_VERSION = '0.3.5';
   const CLIENT_BUILD = '2610Hotfix23';
   const CLIENT_ID = '37bd9669-50c3-4d52-af42-1d240d3ac4f3';
   const CN_SETUP_URL = 'https://setup.icloud.com.cn/setup/ws/1';
@@ -40,7 +40,7 @@
   const LABEL_ALL = '__all_labels__';
   const PAGE_SIZE_OPTIONS = [10, 20, 50, 100, 200];
   const DEFAULT_PAGE_SIZE = 20;
-  const MAX_BATCH_CREATE = 10;
+  const MAX_BATCH_CREATE = 5;
   const BATCH_CREATE_DELAY_MS = 35000;
   const QUERY_DEBOUNCE_MS = 160;
   const USE_SHADOW_DOM = !/Android|Mobile|iPhone|iPad/i.test(navigator.userAgent);
